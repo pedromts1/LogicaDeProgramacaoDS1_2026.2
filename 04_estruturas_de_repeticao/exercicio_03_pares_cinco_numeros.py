@@ -9,3 +9,12 @@ foram digitados. Ao final, imprima a quantidade total.
 """
 
 # TODO: Desenvolva o algoritmo abaixo:
+
+contador_pares = 0
+
+for _ in range(5):
+    numero = int(input("Digite um número: "))
+    if numero % 2 == 0:
+        contador_pares += 1
+
+print(f"Quantidade de números pares: {contador_pares}")
