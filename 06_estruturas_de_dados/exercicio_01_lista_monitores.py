@@ -10,3 +10,11 @@ ENUNCIADO:
 """
 
 # TODO: Desenvolva o algoritmo abaixo:
+
+monitores = ["Ryan Mesquita Damasceno"]
+monitores.append("Julhão dos teclados")
+monitores.append("sonic")
+print (f"""A lista com os monitores adicionados é 
+{monitores}""")
+monitores[0]=("carlão motosserra")
+print(monitores)
