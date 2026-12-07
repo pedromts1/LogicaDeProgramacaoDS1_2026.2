@@ -10,3 +10,27 @@ Percorra a matriz, calcule a média de cada um e exiba:
 """
 
 # TODO: Desenvolva o algoritmo abaixo:
+# Criando uma matriz com 3 alunos
+alunos = [
+    ["João", 7.0, 8.0],
+    ["Maria", 5.0, 6.0],
+    ["Pedro", 4.0, 5.0]
+]
+
+# Percorrendo a matriz
+for aluno in alunos:
+    nome = aluno[0]
+    nota1 = aluno[1]
+    nota2 = aluno[2]
+
+    # Calculando a média
+    media = (nota1 + nota2) / 2
+
+    # Verificando a situação
+    if media >= 6.0:
+        situacao = "Aprovado"
+    else:
+        situacao = "Prova Final"
+
+    # Exibindo o resultado
+    print(f"Aluno: {nome} | Média: {media:.1f} | Situação: {situacao}")

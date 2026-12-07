@@ -12,3 +12,27 @@ SUA MISSÃO:
 """
 
 # TODO: Desenvolva o algoritmo abaixo:
+
+# Lista de itens do laboratório (com duplicatas)
+itens = ["Microscópio", "Béquer", "Proveta", "Béquer", "Microscópio", "Luva"]
+
+# Eliminar duplicatas usando set
+itens_unicos = set(itens)
+
+print("Itens únicos:", itens_unicos)
+
+# Dicionário do inventário
+inventario = {
+    "Microscópio": 5,
+    "Béquer": 10,
+    "Proveta": 7,
+    "Luva": 20
+}
+
+# Consultar um item pelo terminal
+item = input("Digite o nome do item que deseja consultar: ")
+
+# Usar .get() para evitar erro KeyError
+quantidade = inventario.get(item, "Item não encontrado no inventário!")
+
+print("Quantidade:", quantidade)
